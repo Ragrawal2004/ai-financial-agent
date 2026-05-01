@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+phidata
+groq
+tavily-python
+yfinance
+matplotlib
+requests
+python-dotenv
